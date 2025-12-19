@@ -1,8 +1,4 @@
-# AURA CORE PROTOTYPE v0.1
-
-## Usage
-
-### Prerequisites
+## Prerequisites
 
 * Python **3.9+**
 * A virtual environment is strongly recommended
@@ -10,7 +6,7 @@
 
 ---
 
-### Installation
+## Installation
 
 Clone the repository and install the package in editable mode:
 
@@ -31,7 +27,7 @@ aura --help
 
 ---
 
-### Define an Experiment
+## Define an Experiment
 
 Experiments are defined via a minimal YAML configuration file.
 
@@ -56,7 +52,7 @@ The narrative text must be provided as a separate UTF-8 text file.
 
 ---
 
-### Run an Experiment
+## Run an Experiment
 
 From the project root:
 
@@ -76,7 +72,7 @@ All results are printed to the console.
 
 ---
 
-### Cognitive Engine Selection
+## Cognitive Engine Selection
 
 By default, A.U.R.A. uses a **deterministic mock cognitive engine**.
 
@@ -98,7 +94,7 @@ If no API key is found, A.U.R.A. automatically falls back to the mock engine.
 
 ---
 
-### Notes
+## Notes
 
 * All outputs are **console-only** in v0.1
 * No experiment data is persisted to disk
