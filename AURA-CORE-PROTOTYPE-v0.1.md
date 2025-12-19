@@ -1,3 +1,5 @@
+# Usage
+
 ## Prerequisites
 
 * Python **3.9+**
@@ -6,17 +8,10 @@
 
 ---
 
-## Installation
-
-Clone the repository and install the package in editable mode:
+## Installation v0.1
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate        # Linux / macOS
-# or
-.venv\Scripts\Activate.ps1       # Windows
-
-pip install -e .
+pip install git+https://github.com/emiliano-poggi/aura-core-prototype.git@v0.1
 ```
 
 Verify installation:
